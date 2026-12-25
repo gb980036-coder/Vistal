@@ -7026,21 +7026,26 @@ body.phone-mode #iphoneHomeBar { display: block; }
 body.power-save #homePage .hs-snow { display: none !important; }
 body.power-save * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 
-/* ==================== 1.0特别版：AI 生成素材接入 ==================== */
-#homePage[data-wall="snow"] {
-  background: var(--hs-wall-ice, linear-gradient(168deg,#fbfdff,#dce9f8)) center / cover no-repeat !important;
-}
-#homePage[data-wall="white"] {
-  background: var(--hs-wall-moon, linear-gradient(170deg,#ffffff,#eef4fb)) center / cover no-repeat !important;
-}
-#homePage[data-wall="star"],
-#homePage[data-hsdark="1"] {
-  background: var(--hs-wall-star, linear-gradient(170deg,#0b1020,#2a3c61)) center / cover no-repeat !important;
-}
-#musicApp .mapp-disc-cover {
-  background-image: var(--hs-default-cover);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-#musicApp .mapp-disc-cover i { display: none; }
+/* ==================== v37.2+：补齐功能样式 ==================== */
+.love-quote-box{display:flex;gap:12px;align-items:flex-start;padding:18px 16px;border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.86),rgba(232,242,253,.9));border:1px solid var(--border-color);box-shadow:var(--shadow-sm);}
+.love-quote-box>i{color:var(--primary);font-size:18px;margin-top:2px;flex:0 0 auto;}
+.love-quote-box p{margin:0;font-size:15px;line-height:1.9;color:var(--text-primary);}
+.pcal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;font-size:14px;}
+.pcal-nav{width:34px;height:30px;padding:0;display:grid;place-items:center;}
+.pcal-week{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:11px;color:var(--text-tertiary);margin-bottom:4px;}
+.pcal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;}
+.pcal-day{aspect-ratio:1;border:none;border-radius:50%;background:rgba(255,255,255,.65);color:var(--text-primary);font-size:13px;display:grid;place-items:center;cursor:pointer;font-family:inherit;}
+.pcal-day.blank{background:none;pointer-events:none;}
+.pcal-day.today{box-shadow:0 0 0 1px var(--primary);}
+.pcal-day.on{background:linear-gradient(145deg,#f0a8b8,#dc718a);color:#fff;font-weight:600;}
+.pcal-note{text-align:center;font-size:11px;color:var(--text-tertiary);margin-top:10px;}
+.photo-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-height:62vh;overflow:auto;padding:2px;}
+.photo-wall-item{aspect-ratio:1;border:none;border-radius:10px;overflow:hidden;padding:0;background:var(--bg-tertiary);cursor:pointer;}
+.photo-wall-item img{width:100%;height:100%;object-fit:cover;display:block;}
+.emoji-groups{display:flex;gap:6px;overflow-x:auto;padding:7px 10px 2px;scrollbar-width:none;}
+.emoji-groups::-webkit-scrollbar{display:none;}
+.emoji-group-chip{border:1px solid var(--border-color);background:rgba(255,255,255,.65);color:var(--text-secondary);font-size:11px;padding:4px 10px;border-radius:999px;cursor:pointer;white-space:nowrap;font-family:inherit;}
+.emoji-group-chip.on{background:var(--primary);color:#fff;border-color:transparent;}
+.emoji-group-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--border-color);}
+.emoji-group-row img{width:44px;height:44px;object-fit:contain;border-radius:8px;background:var(--bg-tertiary);flex:0 0 auto;}
+.emoji-group-row select{flex:1;min-width:0;padding:6px 8px;}
