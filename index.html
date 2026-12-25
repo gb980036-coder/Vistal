@@ -8,8 +8,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Vislta</title>
 <link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
-<link rel="stylesheet" href="style.css?v=37.3">
-<link rel="stylesheet" href="perf.css?v=37.3">
+<link rel="stylesheet" href="style.css?v=1.0特别版">
+<link rel="stylesheet" href="perf.css?v=1.0特别版">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#3a7bd5">
 <meta name="mobile-web-app-capable" content="yes">
@@ -141,8 +141,6 @@
                 <div class="dropdown-item" onclick="pokeContact()"><i class="fas fa-hand-pointer"></i>戳一戳</div>
                 <div class="dropdown-item" onclick="openChatSettingsHub()"><i class="fas fa-cog"></i>设置中心</div>
                 <div class="dropdown-item" onclick="openChatDateJump()"><i class="fas fa-calendar-day"></i>按日期跳转</div>
-                <div class="dropdown-item" onclick="openScheduleSendModal()"><i class="fas fa-clock"></i>预约发送</div>
-                <div class="dropdown-item" onclick="exportLongScreenshot()"><i class="fas fa-scroll"></i>导出长截图</div>
                 <div class="dropdown-item" onclick="viewContactInfo()"><i class="fas fa-info-circle"></i>查看资料</div>
                 <div class="dropdown-item" onclick="openTaHeartForCurrent()"><i class="fas fa-heart" style="color:#e8456a;"></i>TA 的心动</div>
                 <div class="dropdown-item danger" onclick="clearChatHistory()"><i class="fas fa-trash"></i>清空聊天记录</div>
@@ -194,7 +192,6 @@
               <div class="emoji-tab active" data-tab="emoji">表情</div>
               <div class="emoji-tab" data-tab="custom">我的表情</div>
             </div>
-            <div class="emoji-groups" id="emojiGroupTabs" style="display:none;"></div>
             <div class="emoji-grid" id="emojiGrid"></div>
           </div>
         </div>
@@ -1293,7 +1290,7 @@
                 <i class="fas fa-plus"></i> 添加对方表情
               </button>
             </div>
-            <div class="section-title" style="display:flex;align-items:center;justify-content:space-between;">我的表情库<button class="btn btn-secondary" style="padding:4px 9px;font-size:11px;" onclick="openEmojiGroupManager()">分组</button></div>
+            <div class="section-title">我的表情库</div>
             <div class="emoji-grid" id="myEmojiList" style="padding:8px 12px;"></div>
             <div class="section-title">对方表情库</div>
             <div class="emoji-grid" id="otherEmojiList" style="padding:8px 12px;"></div>
@@ -1648,6 +1645,6 @@
   <span id="tgMiniTitle" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:52vw;">一起听</span>
   <button onclick="event.stopPropagation();toggleTogetherPlay()" style="border:none;background:rgba(255,255,255,.18);color:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;"><i id="tgMiniIcon" class="fas fa-pause"></i></button>
 </div>
-<script src="app.js?v=37.3"></script>
+<script src="app.js?v=1.0特别版"></script>
 </body>
 </html>
